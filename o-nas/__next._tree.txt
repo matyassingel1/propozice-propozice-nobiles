@@ -1,0 +1,5 @@
+:HL["/propozice-propozice-nobiles/_next/static/chunks/0tyv467~cmwm_.css","style"]
+:HL["/propozice-propozice-nobiles/_next/static/media/0926c12c4384550f-s.p.0nas3qtlwu1e5.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/propozice-propozice-nobiles/_next/static/media/1f9e983605289f29-s.p.0~7_67muh398v.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/propozice-propozice-nobiles/_next/static/media/9b8f0e32b229dbc1-s.p.045ah.fd_t~6v.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"o-nas","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"XVQxJehW1YOyFNGxl1k1p"}
